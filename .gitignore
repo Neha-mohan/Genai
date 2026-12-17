@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# personal files
+*.pdf
+*.docx
+note.txt
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# vector stores (later)
+chroma_db/
